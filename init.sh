@@ -4,7 +4,7 @@
 
 set -euo pipefail
 
-VERSION="v2.3.4"
+VERSION="v2.3.5"
 OWNER_REPO="Hyperlong/loopie-cli"
 
 OS="$(uname -s)"
@@ -15,11 +15,11 @@ case "$OS" in
     case "$ARCH" in
       x86_64)
         TARGET="loopie-darwin-amd64"
-        EXPECTED_HASH="61b3bff8a24259e9350dcba64c6108632941cb568434e702ff3f7b2115147a88"
+        EXPECTED_HASH="ce757ace8ae2bdb1ca5af9e86ef7aaa42a00d0fd8f3b17fb81772996b63780d6"
         ;;
       arm64)
         TARGET="loopie-darwin-arm64"
-        EXPECTED_HASH="d53145f3a1ce0096ca03b2942033408edb7f8554564dfc69723aa8f3875f8ff9"
+        EXPECTED_HASH="85919abb8314be1d6adb846cce9d2c9c72f8a247018d31e3a136aca4aadd6de7"
         ;;
       *)
         echo "Error: Unsupported architecture $ARCH on Darwin." >&2
@@ -31,11 +31,11 @@ case "$OS" in
     case "$ARCH" in
       x86_64)
         TARGET="loopie-linux-amd64"
-        EXPECTED_HASH="5eb5fbceacc2f7ec4f36e77cd02197b95f30021be44cd2f39a34c9649373cd3d"
+        EXPECTED_HASH="8d668c1bd76787fedb16323bf7baff5dba587a21322ba54a1bd1c8d8e482ff6f"
         ;;
       aarch64|arm64)
         TARGET="loopie-linux-arm64"
-        EXPECTED_HASH="59fcca801c423454c4931cb0660615c070711976944b9c14d41ac29f7ff5a6bb"
+        EXPECTED_HASH="7f7190ccb5ff9456157086a3f82a8ca395631c1913982cb47525f946d8c97ba9"
         ;;
       *)
         echo "Error: Unsupported architecture $ARCH on Linux." >&2

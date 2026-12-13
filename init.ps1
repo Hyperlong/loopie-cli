@@ -8,7 +8,7 @@ $ErrorActionPreference = "Stop"
 [Console]::InputEncoding  = [System.Text.Encoding]::UTF8
 $OutputEncoding           = [System.Text.Encoding]::UTF8
 
-$Version = "v2.3.4"
+$Version = "v2.3.5"
 $OwnerRepo = "Hyperlong/loopie-cli"
 
 # Detect architecture
@@ -19,11 +19,11 @@ if (-not $Is64Bit) {
 }
 
 $Arch = "windows-amd64"
-$ExpectedHash = "7be50224e487f323cdbac45a9fdd6eb26b0d25a45ea3d7f2f76d43564c86a90d"
+$ExpectedHash = "02c4c13af7a7753dbdd79abcd7013ca39051ee1f12d73d5064808d4d23501e14"
 
 if ($env:PROCESSOR_ARCHITECTURE -eq "ARM64") {
     $Arch = "windows-arm64"
-    $ExpectedHash = "64933478648ae8559824f415810627496c98aaba1717f9a99d0d89656f2402f4"
+    $ExpectedHash = "061d674ec55c2066b2e256287fc74ccf993215706e5d05f05fee25162a8677f8"
 }
 
 $InstallDir = Join-Path $env:LOCALAPPDATA "Loopie\bin"
